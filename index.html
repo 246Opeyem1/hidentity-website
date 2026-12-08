@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIDENTITY LUXE FASHION</title>
+  <meta name="description" content="Discover HIDENTITY LUXE FASHION. Premium streetwear designed for protection and expression.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #080808;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 25px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #292929;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 3px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      min-height: 580px;
+      padding: 100px 7%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: linear-gradient(90deg, #080808, #222, #080808);
+    }
+
+    .hero small {
+      letter-spacing: 5px;
+      color: #aaa;
+    }
+
+    .hero h1 {
+      font-size: clamp(55px, 10vw, 120px);
+      font-weight: 900;
+      line-height: .9;
+      margin: 25px 0;
+    }
+
+    .hero p {
+      color: #bbb;
+      letter-spacing: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      width: fit-content;
+      margin-top: 30px;
+      padding: 16px 30px;
+      background: white;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .section {
+      padding: 75px 7%;
+    }
+
+    .section h2 {
+      font-size: 36px;
+      margin-bottom: 35px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .product {
+      background: #171717;
+      padding: 20px;
+    }
+
+    .product-image {
+      height: 280px;
+      background: #292929;
+      display: grid;
+      place-items: center;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .product h3 { margin-top: 18px; }
+    .product p { color: #aaa; margin-top: 8px; }
+
+    .product a {
+      display: block;
+      margin-top: 20px;
+      padding: 13px;
+      text-align: center;
+      background: white;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 40px 7%;
+      text-align: center;
+      border-top: 1px solid #292929;
+      color: #888;
+    }
+
+    @media(max-width: 700px) {
+      nav a { margin-left: 10px; font-size: 10px; }
+      .products { grid-template-columns: 1fr; }
+      .hero { min-height: 450px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">HIDENTITY</div>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#shop">SHOP</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <small>HIDENTITY LUXE FASHION</small>
+    <h1>PROTECTION<br>& EXPRESSION.</h1>
+    <p>STREETWEAR WITHOUT LIMITS.</p>
+    <a href="#shop" class="btn">EXPLORE COLLECTION</a>
+  </section>
+
+  <section class="section" id="shop">
+    <h2>NEW COLLECTION</h2>
+    <div class="products">
+      <div class="product">
+        <div class="product-image">PRODUCT IMAGE 01</div>
+        <h3>HIDENTITY T-SHIRT</h3>
+        <p>Price: To be updated</p>
+        <a href="#contact">ORDER ON WHATSAPP</a>
+      </div>
+
+      <div class="product">
+        <div class="product-image">PRODUCT IMAGE 02</div>
+        <h3>HIDENTITY SHORTS</h3>
+        <p>Price: To be updated</p>
+        <a href="#contact">ORDER ON WHATSAPP</a>
+      </div>
+
+      <div class="product">
+        <div class="product-image">PRODUCT IMAGE 03</div>
+        <h3>HIDENTITY COLLECTION</h3>
+        <p>Price: To be updated</p>
+        <a href="#contact">ORDER ON WHATSAPP</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>MORE THAN FASHION.</h2>
+    <p>HIDENTITY represents protection, expression and individuality.
+       Discover a different expression of streetwear.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>READY TO ORDER?</h2>
+    <a class="btn" href="https://wa.me/234XXXXXXXXXX">
+      CHAT WITH US
+    </a>
+  </section>
+
+  <footer>
+    HIDENTITY LUXE FASHION<br><br>
+    © 2026 HIDENTITY. ALL RIGHTS RESERVED.
+  </footer>
+</body>
+</html>
